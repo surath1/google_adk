@@ -1,0 +1,19 @@
+# Google ADK Workshop - Core Dependencies
+
+# Core ADK and Vertex AI dependencies
+google-cloud-aiplatform[adk,agent_engines]>=1.87.0
+
+# Environment management
+python-dotenv>=1.0.0
+
+# HTTP requests
+requests>=2.28.0
+
+# Model Context Protocol
+mcp>=0.1.0
+
+# Optional: Additional dependencies for specific agents
+# Uncomment as needed
+
+# For yfinance_mcp agent
+yfinance>=0.2.0

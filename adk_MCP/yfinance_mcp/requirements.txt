@@ -1,0 +1,10 @@
+# YFinance MCP Agent Dependencies
+
+# Core dependencies
+google-cloud-aiplatform[adk,agent_engines]>=1.87.0
+python-dotenv>=1.0.0
+requests>=2.28.0
+
+# Required for stock market functionality
+yfinance>=0.2.0
+
