@@ -1,0 +1,6 @@
+{"type":"entity","name":"tuna","entityType":"person","observations":["30 years old"]}
+{"type":"entity","name":"ttt","entityType":"person","observations":["2 years old","likes playing"]}
+{"type":"entity","name":"viatenema","entityType":"location","observations":[]}
+{"type":"relation","from":"tuna","to":"ttt","relationType":"has son"}
+{"type":"relation","from":"tuna","to":"viatenema","relationType":"lives in"}
+{"type":"relation","from":"ttt","to":"viatenema","relationType":"lives in"}
